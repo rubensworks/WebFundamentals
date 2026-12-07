@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900px" height="400px" viewBox="0 0 900 400">
+<title>The Web (URL + HTTP + HTML) is one of many applications, next to Email, DNS, VoIP, and more, that run on top of the Internet.</title>
+<style>
+@font-face{font-family:'Open Sans';src:local("Open Sans"),local("OpenSans"),url(../../_shared/fonts/OpenSans.woff2) format("woff2"),url(../../_shared/fonts/OpenSans.woff) format("woff")}
+@font-face{font-weight:700;font-family:'Open Sans';src:local("Open Sans Bold"),local("OpenSans-Bold"),url(../../_shared/fonts/OpenSans.Bold.woff2) format("woff2"),url(../../_shared/fonts/OpenSans.Bold.woff) format("woff")}
+
+text {
+  font: bold 32px 'Open Sans', sans-serif;
+  stroke: none !important;
+}
+text.app, text.web {
+  text-anchor: middle;
+}
+text.parts {
+  font-size: 20px;
+}
+
+line, path, rect, circle, polyline {
+  fill: none;
+  stroke-width: 4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* The Internet: a network of connected machines */
+.internet {
+  stroke: #979A9E;
+}
+circle.internet, text.internet {
+  fill: #979A9E;
+}
+
+/* Applications that run on top of the Internet */
+.app {
+  stroke: #8B7FC7;
+}
+text.app, .app .solid {
+  fill: #8B7FC7;
+}
+
+/* The Web is one of these applications */
+.web {
+  stroke: #453688;
+  stroke-width: 5;
+}
+text.web {
+  fill: #453688;
+}
+
+line.uses {
+  stroke-dasharray: 5,7;
+  stroke-linecap: butt;
+}
+rect.more {
+  stroke-dasharray: 5,7;
+  stroke-linecap: butt;
+}
+</style>
+
+<!-- Internet: links -->
+<path class="internet" d="M65,290 Q95,335 140,360"/>
+<path class="internet" d="M140,360 Q185,335 215,290"/>
+<path class="internet" d="M215,290 Q245,335 290,360"/>
+<path class="internet" d="M290,360 Q335,335 365,290"/>
+<path class="internet" d="M365,290 Q395,335 440,360"/>
+<path class="internet" d="M440,360 Q485,335 515,290"/>
+<path class="internet" d="M515,290 Q545,335 590,360"/>
+<path class="internet" d="M590,360 Q635,335 665,290"/>
+<path class="internet" d="M140,360 Q215,394 290,360"/>
+<path class="internet" d="M290,360 Q365,394 440,360"/>
+<path class="internet" d="M440,360 Q515,394 590,360"/>
+
+<!-- Internet: machines -->
+<circle class="internet" cx="65"  cy="290" r="18"/>
+<circle class="internet" cx="215" cy="290" r="18"/>
+<circle class="internet" cx="365" cy="290" r="18"/>
+<circle class="internet" cx="515" cy="290" r="18"/>
+<circle class="internet" cx="665" cy="290" r="18"/>
+<circle class="internet" cx="140" cy="360" r="18"/>
+<circle class="internet" cx="290" cy="360" r="18"/>
+<circle class="internet" cx="440" cy="360" r="18"/>
+<circle class="internet" cx="590" cy="360" r="18"/>
+
+<!-- Applications use the Internet -->
+<line class="app uses" x1="65"  y1="268" x2="65"  y2="162"/>
+<line class="app uses" x1="215" y1="268" x2="215" y2="162"/>
+<line class="web uses" x1="365" y1="268" x2="365" y2="162"/>
+<line class="app uses" x1="515" y1="268" x2="515" y2="162"/>
+<line class="app uses" x1="665" y1="268" x2="665" y2="162"/>
+
+<!-- Email: an envelope -->
+<g class="app" transform="translate(31,92)">
+  <rect x="0" y="0" width="68" height="46"/>
+  <polyline points="0,0 34,26 68,0"/>
+</g>
+<text class="app" x="65" y="32">Email</text>
+
+<!-- DNS: looking up a name -->
+<g class="app" transform="translate(187,84)">
+  <circle cx="24" cy="24" r="20"/>
+  <line x1="39" y1="39" x2="58" y2="58"/>
+</g>
+<text class="app" x="215" y="32">DNS</text>
+
+<!-- Web: a hypertext document -->
+<g class="web" transform="translate(340,80)">
+  <rect x="0" y="0" width="50" height="67"/>
+  <line x1="8" y1="15" x2="37" y2="15"/>
+  <line x1="8" y1="23" x2="37" y2="23"/>
+  <line x1="8" y1="38" x2="37" y2="38"/>
+  <line x1="8" y1="46" x2="37" y2="46"/>
+</g>
+<text class="web" x="365" y="32">Web</text>
+<text class="web parts" x="365" y="60">URL + HTTP + HTML</text>
+
+<!-- VoIP: a telephone handset -->
+<g class="app" transform="translate(485,84)">
+  <path d="M12,14 C12,40 22,50 48,50"/>
+  <rect class="solid" x="2" y="0" width="20" height="26" rx="6"/>
+  <rect class="solid" x="36" y="40" width="26" height="20" rx="6"/>
+</g>
+<text class="app" x="515" y="32">VoIP</text>
+
+<!-- …and many more -->
+<g class="app" transform="translate(640,80)">
+  <rect class="more" x="0" y="0" width="50" height="67"/>
+</g>
+<text class="app" x="665" y="28">…</text>
+
+<text class="internet" x="735" y="301">Internet</text>
+</svg>
